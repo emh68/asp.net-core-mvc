@@ -2,27 +2,9 @@
 bin/
 obj/
 
-# Visual Studio
-.vs/
-*.user
-*.suo
-
 # VS Code settings
 .vscode/
-
-# Logs
-*.log
 
 # OS generated files
 .DS_Store
 Thumbs.db
-
-# Temporary files
-*.tmp
-
-# NuGet packages
-*.nupkg
-packages/
-
-# Others
-*.bak
